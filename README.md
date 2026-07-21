@@ -1,47 +1,66 @@
-# Arquimedes (MSC Consultoria) - snapshot historico
+# Arquimedes
 
-> **ARQUIVADO em 2026-06-15** - mantido como snapshot historico.
-> Codigo original: 7 branches, 408KB TypeScript com 11+ documentos tecnicos.
+Snapshot histórico de uma plataforma educacional experimental da MSC Consultoria.
 
-**Status:** Read-only - Atualizado 2026-06-15
+> **Estado lógico:** arquivado e somente leitura desde 15 de junho de 2026. O repositório permanece disponível para preservar documentação, decisões e branches de evolução.
 
----
+## Visão geral
 
-## O que era
+| Item | Definição |
+|---|---|
+| Período ativo | Dezembro de 2025 a janeiro de 2026 |
+| Estado | Snapshot histórico |
+| Stack predominante | React e TypeScript |
+| Branches preservadas | 7 além da `main` |
+| Destino educacional atual | [MSC Academy](https://github.com/Msc-Company-Org/msc-academy) |
+| Destino de produtos de clientes | [MSC Consultoria](https://github.com/Msc-Company-Org/msc-consultoria) |
 
-Tentativa de "Sistema Educacional MSC Consultoria" - projeto React + TypeScript com
-varios modulos (Admin, Dashboard, App.tsx) e documentacao extensa em `.md`.
+## O que foi o projeto
 
-Criado em 2025-12-12, atualizado pela ultima vez em 2026-01-08.
+O Arquimedes foi uma tentativa inicial de construir um sistema educacional com módulos administrativos, dashboard, trilhas e documentação de arquitetura.
 
-## Estrutura preservada
+O projeto não representa a arquitetura atual da MSC Company e não deve ser usado como base direta para novos produtos.
 
-```
-client/ (nao enviado neste repo)
-11_trilhas_msc_detalhadas.md
+## Conteúdo preservado
+
+```text
 Admin.tsx
-Analise de Requisitos - Sistema Educacional MSC Consultoria.md
 App.tsx
-Arquitetura de Backend e Estrategia de Coleta de Dados.md
 Dashboard.tsx
-Dockerfile
 API_DOCUMENTATION.md
+11_trilhas_msc_detalhadas.md
+Analise de Requisitos - Sistema Educacional MSC Consultoria.md
+Arquitetura de Backend e Estrategia de Coleta de Dados.md
 Documentacao Tecnica Completa - Sistema Educacional MSC.md
-+ 7 branches de iteracao
+Dockerfile
 ```
 
-## Por que arquivado (e NAO deletado)
+Alguns arquivos citados pela documentação original não estão presentes na `main`. As demais branches devem ser auditadas antes de qualquer exclusão.
 
-1. **Snapshot da iteração original** - 7 branches documentam evolução
-2. **Documentação de referência** - vários `.md` de análise de requisitos e arquitetura
-   podem ser úteis para futuros projetos educacionais MSC
-3. **Rastros de decisão** - preserva o que foi pensado antes do pivô
+## Por que foi preservado
 
-## Repos relacionados (ativos)
+1. Registra a evolução da ideia original.
+2. Mantém análises de requisitos e arquitetura potencialmente reutilizáveis.
+3. Permite comparar decisões antigas com os monorepos atuais.
+4. Evita perder conteúdo antes da curadoria da Alexandria.
 
-- [Msc-Company-Org/Academy](https://github.com/Msc-Company-Org/Academy) - plataforma educacional ativa
-- [MSC-Consultoria/arquimedes0.0.1](https://github.com/MSC-Consultoria/arquimedes0.0.1) - versao 0.0.1 arquivada (semente Prometheus)
+## Como reutilizar conteúdo
 
-## Contato
+Não faça merge direto das branches antigas.
 
-Owner: Moises Costa (Finish-Him)
+1. Identifique o documento ou módulo necessário.
+2. Verifique se já existe versão atual no MSC Academy ou MSC Consultoria.
+3. Copie somente o conteúdo válido.
+4. Registre origem, adaptação e decisão.
+5. Adicione a documentação transversal à Alexandria.
+6. Arquive definitivamente o repositório depois da curadoria.
+
+## Repositórios atuais
+
+- [MSC Academy](https://github.com/Msc-Company-Org/msc-academy): plataforma educacional;
+- [MSC Consultoria](https://github.com/Msc-Company-Org/msc-consultoria): produtos e operações de clientes;
+- [Alexandria](https://github.com/Msc-Company-Org/alexandria): documentação e decisões.
+
+## Responsável
+
+Moisés Costa — [Finish-Him](https://github.com/Finish-Him)
